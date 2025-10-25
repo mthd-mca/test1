@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 This is some content
 Branch1 change
+=======
+Branch2 change
+>>>>>>> branch2
